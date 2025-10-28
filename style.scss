@@ -1,0 +1,47 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: boder-box;
+  font-family: "helvetica neue";
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  gap: 10px;
+
+  .section {
+    height: 100%;
+    flex-grow: 1;
+    border: 1px solid rgb(7, 7, 7);
+    background-size: cover;
+    cursor: pointer;
+    background-position: center;
+    transition: all 0.7s cubic-bezier(0.19, 1, 0.22, 1);
+  }
+  .section:hover {
+    flex-grow: 2;
+  }
+
+  .section:nth-child(1) {
+    background-image: url(https://i.pinimg.com/736x/2d/98/25/2d9825cc31ebe4d48d947ed12757cf09.jpg);
+  }
+  .section:nth-child(2) {
+    background-image: url(https://i.pinimg.com/736x/a6/cb/c8/a6cbc86014be65551ab52aa287447a8e.jpg);
+  }
+  .section:nth-child(3) {
+    background-image: url(https://www.hollywoodreporter.com/wp-content/uploads/2023/12/Robert-Downey-Jr-Avengers-Endgame-Everett-H-2023.jpg?w=1296&h=730&crop=1);
+  }
+  .section:nth-child(4) {
+    background-image: url(https://static.toiimg.com/thumb/msid-85706744,width-400,resizemode-4/85706744.jpg);
+  }
+  .section:nth-child(5) {
+    background-image: url(https://blog.myfitness.in/wp-content/uploads/2024/07/343276794_540474808295539_6978677844728215767_n.jpg);
+  }
+}
